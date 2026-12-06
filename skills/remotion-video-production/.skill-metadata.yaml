@@ -1,0 +1,69 @@
+examples:
+  - id: make-explainer-video
+    title:
+      zh: 制作讲解视频
+      en: Make an Explainer Video
+    description:
+      zh: 用 Remotion 制作一支讲解/科普视频并渲染成 mp4
+      en: Build an explainer video with Remotion and render it to mp4
+    prompt:
+      zh: |-
+        请用 Remotion 做一支约 {{时长}} 秒的讲解视频，主题是：{{主题}}。
+
+        要求：
+        1. 横屏 1920×1080、30fps
+        2. 场景分镜清楚，有转场
+        3. 中文大字标题 + 关键数据
+        4. 渲染成 mp4 并给我抽查截图
+      en: |-
+        Please build a ~{{duration}} second explainer video with Remotion about: {{topic}}.
+
+        Requirements:
+        1. Landscape 1920×1080 at 30fps
+        2. Clear scene structure with transitions
+        3. Large Chinese titles plus key numbers
+        4. Render to mp4 and show me check frames
+  - id: data-driven-animation
+    title:
+      zh: 数据驱动动画
+      en: Data-Driven Animation
+    description:
+      zh: 把真实 JSON 数据做成动画图表并渲染
+      en: Turn real JSON data into an animated chart and render it
+    prompt:
+      zh: |-
+        请把这个数据文件做成动画图表视频：
+
+        数据文件：{{JSON 路径}}
+        想表达的重点：{{重点}}
+
+        动画要能看出数值差异，最后给出成片 mp4。
+      en: |-
+        Please turn this data file into an animated chart video:
+
+        Data file: {{JSON path}}
+        What to highlight: {{highlight}}
+
+        The animation should make the numeric differences visible, and produce a final mp4.
+  - id: render-and-cover
+    title:
+      zh: 渲染成片与封面
+      en: Render Video and Cover
+    description:
+      zh: 渲染 mp4、转上传版并生成 4:3 封面图
+      en: Render the mp4, convert an upload-ready version, and generate a 4:3 cover
+    prompt:
+      zh: |-
+        请把当前 Remotion 工程渲染成片，并生成小红书用的 4:3 封面：
+
+        工程目录：{{Remotion 项目路径}}
+        主合成：{{CompositionId}}
+
+        输出：成片 mp4（H.264, yuv420p, faststart）+ 封面 png（1440×1080）
+      en: |-
+        Please render the current Remotion project and generate a 4:3 cover for Xiaohongshu:
+
+        Project directory: {{Remotion project path}}
+        Main composition: {{CompositionId}}
+
+        Output: final mp4 (H.264, yuv420p, faststart) plus a cover png (1440×1080)

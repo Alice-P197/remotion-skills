@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Credentials / environment — never commit
+.env
+.env.*
+
+# Build / render artifacts
+out/
+build/
+runs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
